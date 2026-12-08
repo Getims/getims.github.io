@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MagicJourney — Onepager</title>
+<style>
+  :root { --ink:#2b1f3d; --gold:#c9932e; --paper:#fbf4e4; --violet:#5b3a91; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: "Segoe UI", Roboto, sans-serif; color:var(--ink); background:#efe4cc; line-height:1.45; }
+  .page { max-width:1100px; margin:24px auto; background:var(--paper); border:2px solid var(--gold); border-radius:16px; overflow:hidden; box-shadow:0 10px 40px #0003; }
+  .hero { position:relative; }
+  .hero img { width:100%; display:block; }
+  .hero .play { position:absolute; left:24px; bottom:20px; background:var(--violet); color:#fff; padding:10px 22px; border-radius:30px; font-weight:700; text-decoration:none; border:2px solid #ffd77a; }
+  .content { padding:24px 32px 28px; display:grid; gap:22px; }
+  h2 { font-family: Georgia, serif; color:var(--violet); font-size:20px; margin-bottom:8px; border-bottom:2px solid #e7d3a6; padding-bottom:4px; }
+  .lead { font-size:17px; }
+  .loop { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-weight:600; }
+  .loop span { background:#fff; border:2px solid var(--gold); border-radius:10px; padding:6px 12px; }
+  .loop i { color:var(--gold); font-style:normal; font-size:20px; }
+  .shots { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:12px; }
+  .shots img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:8px; border:2px solid #e7d3a6; background:#ddd; }
+  .features { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .f { background:#fff; border-radius:10px; padding:10px 12px; border-left:4px solid var(--gold); }
+  .f b { display:block; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  ul { padding-left:18px; } li { margin:3px 0; }
+  footer { text-align:center; font-size:13px; color:#7a6a55; padding:10px; border-top:1px solid #e7d3a6; }
+  @media (max-width:800px){ .shots,.features,.two{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <img src="cover.png" alt="MagicJourney key art">
+    <a class="play" href="../" target="_blank">▶ Играть в браузере</a>
+  </div>
+
+  <div class="content">
+    <section>
+      <h2>MagicJourney — «Нарисуй заклинание. Измени мир.»</h2>
+      <p class="lead">2D-платформер-головоломка в уютном аниме-мире парящих островов. Юный ученик мага изучает гримуар и <b>рисует заклинания мышью от руки</b>, чтобы двигать ящики, строить ледяные мосты, летать, уменьшаться и взрывать преграды. <b>Чем точнее рисунок, тем сильнее магия</b>, а у каждой головоломки может быть несколько решений.</p>
+    </section>
+
+    <section>
+      <h2>Игровой цикл</h2>
+      <div class="loop">
+        <span>🧭 Исследование</span><i>→</i><span>📜 Новый свиток</span><i>→</i><span>✍️ Рисование</span><i>→</i><span>🧩 Решение головоломки</span><i>→</i><span>🌀 Портал в новую зону</span>
+      </div>
+      <div class="shots">
+        <img src="shots/shot_level1.png" alt="Уровень 7: Парящие руины">
+        <img src="shots/shot_draw.png" alt="Рисование заклинания">
+        <img src="shots/shot_combo.png" alt="Ледяные блоки"><img src="shots/shot_book.png" alt="Книга заклинаний">
+      </div>
+    </section>
+
+    <section>
+      <h2>Чем игра выделяется</h2>
+      <div class="features">
+        <div class="f"><b>✍️ Магия от руки</b>Заклинание обводят по трафарету, а мир на это время замирает.</div>
+        <div class="f"><b>🎯 Точность = сила</b>От 90% точности заклинание работает в полную силу, неаккуратный рисунок даёт слабый эффект.</div>
+        <div class="f"><b>🌪️ 7 заклинаний, 3 школы</b>Ветер, Созидание, Аркана. Связки вроде «Левитация + Толчок» или «Лёд + Притяжение».</div>
+        <div class="f"><b>📦 Живая физика</b>Ящики, лёд, батуты, движущиеся острова, разрушаемые блоки, слаймы (включая огненного).</div>
+        <div class="f"><b>🧩 Свобода решений</b>Несколько путей прохождения и секретные маршруты.</div>
+        <div class="f"><b>💎 Развитие героя</b>Новые заклинания и секретные камни, которые расширяют инвентарь с 2 до 4 слотов.</div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2>Что делает игрок</h2>
+        <ul>
+          <li>Бегает и прыгает по парящим островам, ищет свитки с новыми заклинаниями.</li>
+          <li>Открывает гримуар и рисует заклинание мышью, пока время стоит на паузе.</li>
+          <li>Прикрепляет готовый листок к себе, ящику, стене или полу и решает головоломку.</li>
+          <li>Ищет секретные маршруты и камни, которые открывают новые слоты магии.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Почему интересно играть</h2>
+        <ul>
+          <li><b>Магия «в руках»:</b> каждое заклинание игрок буквально создаёт сам, а не жмёт кнопку.</li>
+          <li><b>Эксперименты:</b> заклинания сочетаются с физикой и друг с другом, поэтому находить свои решения приятно.</li>
+          <li><b>Плавное обучение → вызов:</b> 4 обучающих уровня, дальше 10 уровней с нарастающей сложностью.</li>
+          <li><b>Для кого:</b> 12+, любители cozy-платформеров и головоломок (Steam, ориентир — Trine, Ori, Scribblenauts).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2>Технологии и AI-assisted development</h2>
+        <ul>
+          <li><b>Стек:</b> собственный движок на TypeScript + Canvas 2D, Vite, Web Audio. Сторонних рантайм-библиотек нет.</li>
+          <li><b>AI:</b> агент Antigravity (Gemini Neon / Hydrogen) писал код и инструменты, локальный ComfyUI + FLUX.1-Kontext генерировал графику.</li>
+          <li><b>Поручал AI:</b> реализацию систем по промптам этапов, редактор уровней, генерацию и нарезку спрайтов, процедурные звуки, документацию.</li>
+          <li><b>Делал сам:</b> концепцию, механики и баланс, архитектуру, план из 10+ этапов, промпты, сборку уровней в редакторе, плейтест и ревью каждого этапа.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Production и перспективы</h2>
+        <ul>
+          <li><b>Прототип:</b> 4 обучающих + 10 основных уровней, секретки, меню, сохранения, звук. Это около 30+ минут игры.</li>
+          <li><b>Готово:</b> ядро механик, физика, 7 заклинаний, враги, редактор уровней, AI-пайплайн графики.</li>
+          <li><b>Полная версия (6 мес.):</b> 4 биома, ~50 уровней, сюжет и лор, новые школы магии, мини-боссы, финальный арт, геймпад/Steam Deck, локализация.</li>
+          <li><b>Монетизация:</b> премиум в Steam за $5–10 с бесплатной демкой; дальше DLC и браузерная версия.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <footer>© 2026 Getims. All rights reserved. MagicJourney — оригинальный проект автора.</footer>
+</div>
+</body>
+</html>
+
+
